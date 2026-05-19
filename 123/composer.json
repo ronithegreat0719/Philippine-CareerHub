@@ -1,0 +1,15 @@
+{
+    "name": "RonnieTuazon/ws03-php",
+    "description": "Philippine CareerHub",
+    "authors": [
+        {"name": "Ronnie C. Tuazon",
+         "email": "tuazonronnie19@gmail.com"
+    }
+    ],
+    "autoload": {
+        "psr-4":{
+            "Framework\\": "Framework/",
+            "App\\": "App/"
+        }
+    }
+}
